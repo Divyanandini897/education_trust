@@ -1,0 +1,371 @@
+.about-history-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.about-history-img {
+  position: relative;
+  overflow: visible;
+}
+
+.about-history-img img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-lg);
+}
+
+.history-year-badge {
+  position: absolute;
+  top: -20px;
+  left: -20px;
+  background: var(--primary);
+  color: var(--white);
+  font-size: 1.3rem;
+  font-weight: 800;
+  padding: 16px 24px;
+  border-radius: var(--border-radius-sm);
+  letter-spacing: -0.5px;
+}
+
+.about-desc {
+  color: #666;
+  line-height: 1.8;
+  margin-bottom: 36px;
+  font-size: 1.05rem;
+}
+
+.history-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.timeline-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 0;
+  background: transparent;
+  border-bottom: 1px solid #eee;
+  transition: var(--transition);
+}
+
+.timeline-item:hover {
+  padding-left: 10px;
+}
+
+.timeline-dot {
+  width: 12px;
+  height: 12px;
+  background: var(--primary);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.timeline-year {
+  font-weight: 700;
+  color: var(--primary);
+  font-size: 0.9rem;
+  min-width: 50px;
+  letter-spacing: 0.5px;
+}
+
+.timeline-event {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+/* Vision & Mission */
+.vm-section {
+  background: var(--light);
+}
+.vm-bg { display: none; }
+
+.vm-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.vm-card {
+  padding: 50px 40px;
+  text-align: center;
+  background: var(--white);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.vm-card.highlight {
+  background: var(--primary);
+  color: var(--white);
+}
+
+.vm-card.highlight p {
+  color: rgba(255,255,255,0.85);
+}
+
+.vm-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-4px);
+}
+
+.vm-icon {
+  font-size: 2.5rem;
+  margin-bottom: 24px;
+  color: var(--primary);
+}
+
+.vm-card.highlight .vm-icon {
+  color: var(--white);
+}
+
+.vm-card h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 16px;
+}
+
+.vm-card.highlight h3 {
+  color: var(--white);
+}
+
+.vm-card p {
+  color: #666;
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+/* Founder */
+.founder-section { background: var(--white); }
+
+.founder-grid {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.founder-image {
+  position: relative;
+}
+
+.founder-image img {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-md);
+}
+
+.founder-name-card {
+  position: absolute;
+  bottom: -20px;
+  left: -20px;
+  background: var(--primary);
+  padding: 20px 30px;
+  text-align: center;
+  border-radius: var(--border-radius-sm);
+  box-shadow: var(--shadow-md);
+}
+
+.founder-name-card h4 {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--white);
+  margin-bottom: 4px;
+}
+
+.founder-name-card span {
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.8);
+}
+
+.founder-quote-icon {
+  font-size: 2rem;
+  color: var(--primary-light);
+  margin: 0 0 20px;
+}
+
+.founder-message {
+  font-size: 1.15rem;
+  color: #555;
+  line-height: 1.8;
+  font-weight: 400;
+  padding: 36px;
+  border-left: 4px solid var(--primary);
+  background: var(--light);
+  border-radius: 0 var(--border-radius) var(--border-radius) 0;
+}
+
+/* Objectives */
+.objectives-section {
+  background: var(--light);
+}
+
+.objectives-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.objective-card {
+  padding: 36px 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  background: var(--white);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.objective-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-4px);
+}
+
+.obj-check {
+  font-size: 2rem;
+  color: var(--primary);
+}
+
+.objective-card p {
+  color: #666;
+  font-size: 1rem;
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+/* Team */
+.team-section { background: var(--white); }
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.team-card {
+  padding: 36px 20px;
+  text-align: center;
+  background: var(--white);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.team-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-4px);
+}
+
+.team-img-wrap {
+  width: 130px;
+  height: 130px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid var(--primary-light);
+}
+
+.team-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: var(--transition);
+}
+
+.team-card:hover .team-img-wrap img {
+  transform: scale(1.1);
+}
+
+.team-card h4 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 4px;
+}
+
+.team-card span {
+  font-size: 0.85rem;
+  color: var(--gray);
+}
+
+/* Achievements */
+.achievements-section {
+  background: var(--light);
+}
+
+.achievements-bg { display: none; }
+
+.achievements-list {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 24px;
+}
+
+.achievement-item {
+  padding: 36px 20px;
+  text-align: center;
+  position: relative;
+  background: var(--white);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.achievement-item:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-4px);
+}
+
+.ach-icon {
+  font-size: 2.2rem;
+  margin-bottom: 16px;
+  color: var(--primary);
+}
+
+.ach-year {
+  font-size: 0.85rem;
+  color: var(--primary);
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.ach-title {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+.ach-badge {
+  display: none;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .about-history-grid { grid-template-columns: 1fr; gap: 40px; }
+  .founder-grid { grid-template-columns: 1fr; gap: 40px; }
+  .objectives-grid { grid-template-columns: repeat(2, 1fr); }
+  .team-grid { grid-template-columns: repeat(2, 1fr); }
+  .achievements-list { grid-template-columns: repeat(3, 1fr); }
+  .founder-image img { height: 380px; }
+}
+
+@media (max-width: 600px) {
+  .vm-grid { grid-template-columns: 1fr; }
+  .objectives-grid { grid-template-columns: 1fr; }
+  .team-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .achievements-list { grid-template-columns: repeat(2, 1fr); }
+  .about-history-img img { height: 350px; }
+}
